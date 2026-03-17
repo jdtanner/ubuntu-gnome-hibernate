@@ -1,0 +1,8 @@
+{
+    "uuid": "hibernate-status@dromi",
+    "name": "Hibernate Status Button",
+    "url": "https://github.com/arelange/gnome-shell-extension-hibernate-status",
+    "description": "Adds a Hibernate button in the power menu. Forked from the original by arelange/p91paul/slaclau, updated for GNOME 50.",
+    "shell-version": ["45", "46", "47", "48", "50"],
+    "version": 50
+}
